@@ -15,7 +15,7 @@ class $modify(AIDecorEditorUI, EditorUI) {
 
         // Create a button in the editor menu
         auto spr = ButtonSprite::create("AI Decor", "goldFont.fnt", "GJ_button_01.png", 0.7f);
-        auto btn = CCMenuItemSpriteExtra::create(
+        auto btn= CCMenultemExt::createSpriteExtra(spr,[this]{this->onAiDecor(nullptr
             spr, this, menu_selector(AIDecorEditorUI::onAIDecor)
         );
         btn->setID("ai-decor-btn"_spr);
