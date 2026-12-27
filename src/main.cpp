@@ -25,7 +25,7 @@ class $modify(AIDecorEditorUI, EditorUI) {
             menu->updateLayout();
         }
         return true;
-    }
+    
 
     void onAIDecor(CCObject*) {
         auto apiKey = Mod::get()->getSettingValue<std::string>("gemini-api-key");
