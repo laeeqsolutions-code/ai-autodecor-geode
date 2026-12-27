@@ -11,7 +11,7 @@ class $modify(AIDecorEditorUI, EditorUI) {
     };
 
     bool init(LevelEditorLayer* editorLayer) {
-        if (!EditorUI::init(editorLayer)) return false;
+        if (!init(editorLayer)) return false;
 
         // Create a button in the editor menu
         auto spr = ButtonSprite::create("AI Decor", "goldFont.fnt", "GJ_button_01.png", 0.7f);
