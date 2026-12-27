@@ -1,0 +1,26 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"android": "2.2081",
+		"win": "2.2081"
+	},
+	"id": "ayan.ai_autodecor",
+	"name": "AI Auto Decor",
+	"version": "v1.0.0",
+	"developer": "Ayan",
+	"description": "Select blocks in the editor and let AI automatically generate decoration around them.",
+	"settings": {
+		"gemini-api-key": {
+			"type": "string",
+			"name": "Gemini API Key",
+			"description": "Paste your Gemini API key here to enable AI generation.",
+			"default": ""
+		},
+		"decor-style": {
+			"type": "string",
+			"name": "Default Style",
+			"description": "e.g. Neon Glow, Core, Modern, Hell",
+			"default": "Neon Glow"
+		}
+	}
+}
