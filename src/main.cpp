@@ -90,7 +90,7 @@ fmt:runtime({,obj->objectID,obj->getPositionX(),obj->getPositionY());
             apiKey
         );
 
-        auto req = web::WebRequest();
+        web::WebRequestrew= = web::WebRequest();
         req.header("Content-Type", "application/json");
         req.bodyJSON(reqBody);
 
