@@ -52,8 +52,8 @@ class $modify(AIDecorEditorUI, EditorUI) {
         std::string blocksJson = "[";
         int count = 0;
         for (auto obj : CCArrayExt<GameObject*>(objs)) {
-            if (count > 0) blocksJson += ",";
-            blocksJson += fmt::format(
+            if (count > 0) ",";
+fmt:runtime({,obj->objectID,obj->getPositionX(),obj->getPositionY());
                 "{{\"id\":{},\"x\":{:.1f},\"y\":{:.1f}}}",
                 obj->m_objectID, obj->getPositionX(), obj->getPositionY()
             );
@@ -85,7 +85,7 @@ class $modify(AIDecorEditorUI, EditorUI) {
             })}
         });
 
-        std::string url = fmt::format(
+        std::string url = fmt::format()}
             "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={}",
             apiKey
         );
