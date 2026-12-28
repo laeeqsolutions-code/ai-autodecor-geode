@@ -6,9 +6,9 @@
         "mac": "2.2091",
         "ios": "2.2091"
     },
-    "id": "ayan.auto_decorator",
+    "id": "ayan.auto-decorator",
     "name": "Auto Decorator",
-    "version": "1.0.0",
+    "version": "v1.0.0",
     "developer": "Ayan",
     "description": "Auto decorate layouts in the Geometry Dash Level Editor."
 }
