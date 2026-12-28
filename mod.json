@@ -1,26 +1,14 @@
 {
-	"geode": "6.2.0",
-	"gd": {
-		"android": "2.2091",
-		"win": "2.2091"
-	},
-	"id": "ayan.ai_autodecor",
-	"name": "AI Auto Decor",
-	"version": "v1.0.0",
-	"developer": "Ayan",
-	"description": "Select blocks in the editor and let AI automatically generate decoration around them.",
-	"settings": {
-		"gemini-api-key": {
-			"type": "string",
-			"name": "Gemini API Key",
-			"description": "Paste your Gemini API key here to enable AI generation.",
-			"default": ""
-		},
-		"decor-style": {
-			"type": "string",
-			"name": "Default Style",
-			"description": "e.g. Neon Glow, Core, Modern, Hell",
-			"default": "Neon Glow"
-		}
-	}
+    "geode": "5.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "ayan.auto_decorator",
+    "name": "Auto Decorator",
+    "version": "1.0.0",
+    "developer": "Ayan",
+    "description": "Auto decorate layouts in the Geometry Dash Level Editor."
 }
