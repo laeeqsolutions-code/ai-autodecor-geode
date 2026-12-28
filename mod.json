@@ -1,14 +1,14 @@
 {
-    "geode": "5.0.0",
-    "gd": {
-        "win": "2.2091",
-        "android": "2.2091",
-        "mac": "2.2091",
-        "ios": "2.2091"
-    },
-    "id": "ayan.auto-decorator",
-    "name": "Auto Decorator",
-    "version": "v1.0.0",
-    "developer": "Ayan",
-    "description": "Auto decorate layouts in the Geometry Dash Level Editor."
+	"geode": "5.x.x",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "yourname.autodecorator",
+	"name": "AutoDecorator",
+	"version": "v1.0.0",
+	"developer": "YourName",
+	"description": "Auto-decorates levels in the Level Editor"
 }
